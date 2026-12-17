@@ -1,0 +1,54 @@
+{
+  "repo": "us-haunted-places-geocoded-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "haunted_places.parquet",
+      "rows": 10992,
+      "bytes": 1793409,
+      "columns": [
+        {
+          "column": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state_abbrev",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "longitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "latitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "city_longitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "city_latitude",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
